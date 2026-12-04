@@ -13,4 +13,4 @@ A B.Tech Computer Science and Engineering (AI & ML) repository documenting Linux
 ## Links
 
 - **GitHub:** [https://github.com/Ravi-Yadav922](https://github.com/Ravi-Yadav922)
-- **LinkedIn:** [https://www.linkedin.com/in/<your-linkedin-url>](https://www.linkedin.com/in/<your-linkedin-url>)
+- **LinkedIn:** [https://www.linkedin.com/in/ravi-yadav-073b46430/](https://www.linkedin.com/in/ravi-yadav-073b46430/)
