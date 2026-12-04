@@ -1,0 +1,15 @@
+==========================================
+System Information Report
+Name: Ravi Yadav | Roll No: <2601730016> | Date: Fri Dec  4 10:48:15 AM IST 2026
+==========================================
+CPU Model      : Intel(R) Core(TM) Ultra 5 225H
+CPU Cores      : 4
+Memory         : Total: 3.3Gi, Used: 1.4Gi
+
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+   8268 ps               400
+   8256 bash            18.1
+   4213 gnome-shell      2.6
+==========================================
+Report generated successfully.
